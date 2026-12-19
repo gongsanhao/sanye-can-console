@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "updated": "2026-12-19",
+  "app": {
+    "versionCode": 7,
+    "versionName": "3.0",
+    "file": "sanye-console-v3.0.apk",
+    "sha256": "fd1e9c7e74651b0179e95badb161499f94e4842f21b8370e3fbed23f6308612f",
+    "changelog": "支持 GitHub 云端固件/APP 更新；固件先下载缓存再刷入；保留三爷徽标与滑动返回。"
+  },
+  "firmware": [
+    {
+      "key": "c6noreboot",
+      "label": "noreboot 3.35.3.12 中文版（C6）",
+      "version": "3.35.3.12",
+      "chip": "C6",
+      "file": "P4can-universal-noreboot.C6.zh-CN.OTA.REV3.X.bin",
+      "sha256": "9e668c6e526831f7b467142ffdf49307a11593fe2f2b095394ecaa6e697fd4d1",
+      "size": 1668640,
+      "note": "适配 ESP32-P4 + ESP32-C6 协处理器板，REV3.X，中文。C5 板不可刷此固件。"
+    }
+  ]
+}
